@@ -28,6 +28,10 @@ You can find our detailed contribution guidelines over here:
 
 <https://pwning.owasp-juice.shop/companion-guide/latest/part3/contribution.html>
 
+## Running Tests Locally
+
+Run `npm test` from the repository root to execute the frontend, server, and API test suites in sequence; each suite can also be run individually via `npm run test:frontend`, `npm run test:server`, or `npm run test:api`. Coverage reports for all three suites are generated with `npm run test:coverage`. For the Cypress end-to-end tests, start the application first with `npm start` and then run `npm run test:e2e` in a second terminal.
+
 ## I18N Contributions
 
 Learn all about our crowdsourced [translation project on Crowdin](https://crowdin.com/project/owasp-juice-shop)
