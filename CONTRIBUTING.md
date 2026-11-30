@@ -22,6 +22,8 @@ The ten minimum requirements for code contributions are:
 9. [Contributing to translations](https://pwning.owasp-juice.shop/companion-guide/latest/part3/translation.html) _should_ be done via [Crowdin](https://crowdin.com/project/owasp-juice-shop) and _not_ via GitHub PRs.
 10. Particularly low-effort contributions (e.g. incomplete typo fixes in a single file, trivial text changes, code formatting) or any forms of potential "contribution farming" _must not_ be submitted as PRs. Doing so more than once _might_ be [considered spamming and handled accordingly](https://pwning.owasp-juice.shop/companion-guide/latest/part3/contribution.html#_handling_of_spam_prs).
 
+Development requires a Node.js version within the range declared in the `engines` field of [`package.json`](./package.json), currently `22 - 26`.
+
 ### Contribution Guidelines
 
 You can find our detailed contribution guidelines over here:
