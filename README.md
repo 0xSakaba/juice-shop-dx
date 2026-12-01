@@ -90,9 +90,9 @@ For a detailed introduction, full list of features and architecture overview ple
 4. Run `npm start`
 5. Browse to <http://localhost:3000>
 
-> Each packaged distribution includes some binaries for `sqlite3` and
-> `libxmljs2` bound to the OS and node.js version which `npm install` was
-> executed on.
+> Each packaged distribution includes binaries for `sqlite3` and
+> `libxmljs2` that are compiled for the operating system and Node.js version
+> on which `npm install` was run.
 
 ### Docker Container
 
